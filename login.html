@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Shree Consultants EPF ESIC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background: radial-gradient(circle at top right, #1e3a8a, #0f172a);
+        }
+        .login-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(20px);
+            padding: 3rem;
+            border-radius: 30px;
+            border: 1px solid var(--glass-border);
+            width: 100%;
+            max-width: 400px;
+            box-shadow: var(--glass-shadow);
+            text-align: center;
+        }
+        .login-card h1 {
+            margin-bottom: 0.5rem;
+            font-size: 1.8rem;
+        }
+        .login-card p {
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+        }
+        .error-msg {
+            color: #ef4444;
+            font-size: 0.85rem;
+            margin-top: 1rem;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-card">
+        <img src="assets/epf_esic_logo_1778731732334.png" alt="Logo" style="width: 60px; margin-bottom: 1rem; border-radius: 12px;">
+        <h1>Admin Portal</h1>
+        <p>Enter your credentials to manage Shree Consultants EPF ESIC</p>
+        
+        <form id="loginForm">
+            <div class="form-group" style="text-align: left;">
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="admin@shree.com" required>
+            </div>
+            <div class="form-group" style="text-align: left;">
+                <label>Password</label>
+                <input type="password" id="password" placeholder="••••••••" required>
+            </div>
+            <button type="submit" class="btn-primary" style="width: 100%;">Access Dashboard</button>
+        </form>
+        <button onclick="bypassLogin()" style="margin-top: 1rem; background: transparent; border: 1px solid var(--primary-light); color: var(--primary-light); width: 100%; padding: 0.8rem; border-radius: 12px; cursor: pointer; font-size: 0.8rem;">Quick Admin Access (Testing Only)</button>
+        <p id="error" class="error-msg">Invalid credentials. Please try again.</p>
+        
+        <script>
+            function bypassLogin() {
+                localStorage.setItem('isAdminLoggedIn', 'true');
+                window.location.href = 'admin.html';
+            }
+        </script>
+        
+        <a href="index.html" style="display: block; margin-top: 2rem; color: var(--text-muted); text-decoration: none; font-size: 0.85rem;">← Back to Website</a>
+    </div>
+
+    <script>
+        lucide.createIcons();
+        
+        document.getElementById('loginForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            
+            // Hardcoded credentials for simulation
+            if (email === 'admin@shree.com' && password === 'admin123') {
+                localStorage.setItem('isAdminLoggedIn', 'true');
+                window.location.href = 'admin.html';
+            } else {
+                document.getElementById('error').style.display = 'block';
+            }
+        });
+    </script>
+</body>
+</html>

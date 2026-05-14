@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Shree Consultants EPF ESIC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside>
+            <div class="logo-area">
+                <img src="assets/epf_esic_logo_1778731732334.png" alt="Logo">
+                <h2>Admin Panel</h2>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active"><i data-lucide="layout-grid"></i> Overview</a></li>
+                    <li><a href="#"><i data-lucide="users"></i> Client List</a></li>
+                    <li><a href="#"><i data-lucide="file-check"></i> Pending Filings</a></li>
+                    <li><a href="#"><i data-lucide="credit-card"></i> Revenue</a></li>
+                </ul>
+            </nav>
+            <div style="margin-top: auto; padding-top: 2rem; border-top: 1px solid var(--glass-border);">
+                <a href="#" onclick="logout()" style="color: #ef4444; text-decoration: none; font-size: 0.9rem;"><i data-lucide="log-out"></i> Logout</a>
+            </div>
+        </aside>
+
+        <!-- Main Workspace -->
+        <main>
+            <header>
+                <div>
+                    <h1 style="font-weight: 800; font-size: 2rem;">Admin Dashboard</h1>
+                    <p style="color: var(--text-muted);">Manage all compliance activities for Shree Consultants EPF ESIC</p>
+                </div>
+                <div class="header-search" style="margin-left: 2rem;">
+                    <i data-lucide="search" style="color: var(--text-muted);"></i>
+                    <input type="text" id="customerSearch" placeholder="Search client name..." onkeyup="filterCustomers()">
+                </div>
+                <div class="user-profile">
+                    <div style="text-align: right;">
+                        <p style="font-weight: 600;">Super Admin</p>
+                        <p style="font-size: 0.8rem; color: var(--secondary);">Verified Account</p>
+                    </div>
+                    <div class="avatar" style="background: var(--secondary);">SA</div>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <div class="stats-card">
+                    <h3>Total Clients</h3>
+                    <p class="value">1,240</p>
+                    <p class="trend up"><i data-lucide="trending-up"></i> 45 new this month</p>
+                </div>
+                <div class="stats-card">
+                    <h3>Revenue (May)</h3>
+                    <p class="value">₹ 8,12,000</p>
+                    <p class="trend up"><i data-lucide="trending-up"></i> +18% growth</p>
+                </div>
+                <div class="stats-card">
+                    <h3>Active DSCs</h3>
+                    <p class="value">312</p>
+                    <p style="color: var(--text-muted); font-size: 0.85rem;">12 renewals pending</p>
+                </div>
+            </div>
+
+            <div class="content-section active">
+                <h2 style="margin-bottom: 1.5rem;">Recent Client Activity</h2>
+                <table style="width: 100%; border-collapse: separate; border-spacing: 0 10px;">
+                    <thead>
+                        <tr style="text-align: left; color: var(--text-muted); font-size: 0.9rem;">
+                            <th style="padding: 1rem;">Client Name</th>
+                            <th>Service Type</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="background: var(--bg-card);">
+                            <td style="padding: 1.5rem; border-radius: 12px 0 0 12px;">Alpha Logistics Pvt Ltd</td>
+                            <td>EPF ECR Making</td>
+                            <td><span style="color: #fbbf24;">In Progress</span></td>
+                            <td style="border-radius: 0 12px 12px 0;"><button class="btn-primary" style="padding: 0.4rem 0.8rem; font-size: 0.75rem;">Review</button></td>
+                        </tr>
+                        <tr style="background: var(--bg-card);">
+                            <td style="padding: 1.5rem; border-radius: 12px 0 0 12px;">Himalayan Heights Hotel</td>
+                            <td>ESIC Monthly Filing</td>
+                            <td><span style="color: #10b981;">Completed</span></td>
+                            <td style="border-radius: 0 12px 12px 0;"><button class="btn-primary" style="padding: 0.4rem 0.8rem; font-size: 0.75rem;">View Receipt</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        lucide.createIcons();
+        
+        function logout() {
+            localStorage.removeItem('isAdminLoggedIn');
+            window.location.href = 'login.html';
+        }
+
+        function filterCustomers() {
+            const input = document.getElementById('customerSearch');
+            const filter = input.value.toUpperCase();
+            const table = document.querySelector('table');
+            const tr = table.getElementsByTagName('tr');
+
+            for (let i = 1; i < tr.length; i++) {
+                const td = tr[i].getElementsByTagName('td')[0];
+                if (td) {
+                    const txtValue = td.textContent || td.innerText;
+                    if (txtValue.toUpperCase().indexOf(filter) > -1) {
+                        tr[i].style.display = "";
+                    } else {
+                        tr[i].style.display = "none";
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>

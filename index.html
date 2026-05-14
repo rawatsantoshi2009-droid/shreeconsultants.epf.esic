@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Consultants EPF ESIC | Expert Services in Dehradun</title>
+    <meta name="description" content="Shree Consultants provides expert EPF ECR making, ESIC filing, and Class 3 Digital Signature (DSC) services. Trusted compliance partner in Dehradun.">
+    <meta name="keywords" content="EPF ECR, ESIC Filing, DSC Registration, Digital Signature Dehradun, EPF Consultant Dehradun, Shree Consultants">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside>
+            <div class="logo-area">
+                <img src="assets/epf_esic_logo_1778731732334.png" alt="Shree Consultants EPF ESIC Logo">
+                <h2>Shree Consultants EPF ESIC</h2>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active" onclick="showSection('dashboard')"><i data-lucide="layout-dashboard"></i> Services Overview</a></li>
+                    <li><a href="#" onclick="showSection('ecr')"><i data-lucide="file-spreadsheet"></i> EPF ECR Service</a></li>
+                    <li><a href="#" onclick="showSection('esic')"><i data-lucide="clipboard-check"></i> ESIC Filing</a></li>
+                    <li><a href="#" onclick="showSection('dsc')"><i data-lucide="key"></i> Make DSC</a></li>
+                    <li><a href="login.html" style="color: var(--accent); margin-top: 1rem;"><i data-lucide="lock"></i> Admin Login</a></li>
+                </ul>
+            </nav>
+            <div style="margin-top: auto; padding-top: 2rem; border-top: 1px solid var(--glass-border);">
+                <a href="#" style="color: var(--text-muted); text-decoration: none; font-size: 0.9rem; display: block; margin-bottom: 1rem;"><i data-lucide="settings"></i> Settings</a>
+                <div style="font-size: 0.75rem; color: var(--text-muted); line-height: 1.4;">
+                    <p style="font-weight: 600; color: var(--text-main); margin-bottom: 0.5rem;">Head Office:</p>
+                    <p>59 Aman Vihar, Near ITI college,<br>Niranjanpur Majra,<br>Dehradun 248171</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Workspace -->
+        <main>
+            <header>
+                <div class="header-search">
+                    <i data-lucide="search" style="color: var(--text-muted);"></i>
+                    <input type="text" placeholder="Search transactions, members, or filings...">
+                </div>
+                <div class="user-profile">
+                    <div style="text-align: right;">
+                        <p style="font-weight: 600;">Alpha Corp</p>
+                        <p style="font-size: 0.8rem; color: var(--text-muted);">Employer Admin</p>
+                    </div>
+                    <div class="avatar">AC</div>
+                </div>
+            </header>
+
+            <!-- Dashboard View -->
+            <div id="dashboard" class="content-section active">
+                <div style="background: url('assets/epf_esic_hero_1778731757779.png'); background-size: cover; background-position: center; height: 200px; border-radius: 24px; margin-bottom: 2rem; position: relative; overflow: hidden; display: flex; align-items: center; padding: 0 3rem; border: 1px solid var(--glass-border);">
+                    <div style="position: absolute; inset: 0; background: linear-gradient(to right, rgba(15,23,42,0.9), transparent);"></div>
+                    <div style="position: relative; z-index: 1;">
+                        <h1 style="font-weight: 800; font-size: 2.2rem; margin-bottom: 0.5rem;">Expert Compliance Solutions</h1>
+                        <p style="color: var(--text-muted);">Specializing in EPF, ESIC, and Digital Signature (DSC) Registration</p>
+                    </div>
+                </div>
+                
+                <div class="dashboard-grid">
+                    <div class="stats-card">
+                        <i data-lucide="file-text" style="color: var(--primary-light); margin-bottom: 1rem;"></i>
+                        <h3>EPF ECR Making</h3>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">Professional generation of Electronic Challan-cum-Return (ECR) for timely EPF filings.</p>
+                        <button onclick="showSection('ecr')" class="btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.8rem;">Start ECR</button>
+                    </div>
+                    <div class="stats-card">
+                        <i data-lucide="shield" style="color: var(--secondary); margin-bottom: 1rem;"></i>
+                        <h3>ESIC Filing</h3>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">Complete management of your Employees' State Insurance (ESI) monthly contributions and returns.</p>
+                        <button onclick="showSection('esic')" class="btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.8rem;">File ESIC</button>
+                    </div>
+                    <div class="stats-card">
+                        <i data-lucide="key" style="color: var(--accent); margin-bottom: 1rem;"></i>
+                        <h3>DSC Registration</h3>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">New applications and renewals of Class 3 Digital Signature Certificates (DSC) with USB tokens.</p>
+                        <button onclick="showSection('dsc')" class="btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.8rem;">Get DSC</button>
+                    </div>
+                </div>
+
+                <div class="content-section active" style="background: transparent; border: none; padding: 0;">
+                    <h2 style="margin-bottom: 1.5rem;">Recent Activity</h2>
+                    <table style="width: 100%; border-collapse: separate; border-spacing: 0 10px;">
+                        <thead>
+                            <tr style="text-align: left; color: var(--text-muted); font-size: 0.9rem;">
+                                <th style="padding: 1rem;">Transaction</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="background: var(--bg-card); border-radius: 12px;">
+                                <td style="padding: 1.5rem; border-radius: 12px 0 0 12px;">EPF ECR - April 2026</td>
+                                <td>May 10, 2026</td>
+                                <td>₹ 4,52,400</td>
+                                <td style="border-radius: 0 12px 12px 0;"><span style="background: rgba(16, 185, 129, 0.2); color: #10b981; padding: 0.4rem 1rem; border-radius: 50px; font-size: 0.8rem;">Success</span></td>
+                            </tr>
+                            <tr style="background: var(--bg-card);">
+                                <td style="padding: 1.5rem; border-radius: 12px 0 0 12px;">ESIC Monthly - April 2026</td>
+                                <td>May 08, 2026</td>
+                                <td>₹ 1,22,150</td>
+                                <td style="border-radius: 0 12px 12px 0;"><span style="background: rgba(16, 185, 129, 0.2); color: #10b981; padding: 0.4rem 1rem; border-radius: 50px; font-size: 0.8rem;">Success</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- ECR Maker Section -->
+            <div id="ecr" class="content-section">
+                <h1 style="margin-bottom: 1rem;">EPF ECR Challan Maker</h1>
+                <p style="color: var(--text-muted); margin-bottom: 2.5rem;">Generate Electronic Challan-cum-Return for the current wage month.</p>
+                
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                    <div>
+                        <div class="form-group">
+                            <label>Wage Month</label>
+                            <input type="month" value="2026-04">
+                        </div>
+                        <div class="form-group">
+                            <label>Upload Member Data (Excel/CSV)</label>
+                            <div style="border: 2px dashed var(--glass-border); padding: 3rem; border-radius: 12px; text-align: center; cursor: pointer;">
+                                <i data-lucide="upload-cloud" style="width: 48px; height: 48px; margin-bottom: 1rem; color: var(--primary-light);"></i>
+                                <p>Drag & drop or <span style="color: var(--primary-light);">browse files</span></p>
+                            </div>
+                        </div>
+                        <button class="btn-primary">Generate Draft ECR</button>
+                    </div>
+                    <div style="background: rgba(0,0,0,0.2); padding: 2rem; border-radius: 20px;">
+                        <h3 style="margin-bottom: 1rem;">Summary Preview</h3>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+                            <span>Total Members</span>
+                            <span>142</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+                            <span>Total Wages</span>
+                            <span>₹ 34,20,000</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 1rem; font-weight: bold; color: var(--primary-light);">
+                            <span>EPF Contribution</span>
+                            <span>₹ 4,10,400</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ESIC Filing Section -->
+            <div id="esic" class="content-section">
+                <h1 style="margin-bottom: 1rem;">ESIC Monthly Filing</h1>
+                <p style="color: var(--text-muted); margin-bottom: 2.5rem;">Calculate and file monthly ESIC contributions for all eligible employees.</p>
+                <div class="form-group">
+                    <label>Filing Period</label>
+                    <select>
+                        <option>April 2026</option>
+                        <option>March 2026</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Employer Contribution Rate</label>
+                    <input type="text" value="3.25%" disabled>
+                </div>
+                <button class="btn-primary">Calculate Contribution</button>
+            </div>
+
+            <!-- DSC Section -->
+            <div id="dsc" class="content-section">
+                <h1 style="margin-bottom: 1rem;">Digital Signature Certificate (DSC)</h1>
+                <p style="color: var(--text-muted); margin-bottom: 2.5rem;">Apply for or renew Class 3 DSC for signing compliance documents.</p>
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;">
+                    <div style="background: rgba(255,255,255,0.05); padding: 1.5rem; border-radius: 16px; border: 1px solid var(--glass-border);">
+                        <i data-lucide="shield-check" style="color: var(--secondary); margin-bottom: 1rem;"></i>
+                        <h4>Class 3 Combo</h4>
+                        <p style="font-size: 0.8rem; margin: 1rem 0; color: var(--text-muted);">Signature + Encryption for e-filing & Tenders.</p>
+                        <p style="font-weight: 800; font-size: 1.2rem;">₹ 2,499</p>
+                        <button class="btn-primary" style="padding: 0.5rem 1rem; margin-top: 1rem; font-size: 0.8rem;">Apply Now</button>
+                    </div>
+                    <!-- More DSC cards can go here -->
+                </div>
+            </div>
+
+            <!-- EPF Claims Section -->
+            <div id="claims" class="content-section">
+                <h1 style="margin-bottom: 1rem;">EPF Member Claims</h1>
+                <p style="color: var(--text-muted); margin-bottom: 2.5rem;">Process withdrawal (Form 19), pension (Form 10C), or advance claims.</p>
+                <div class="form-group">
+                    <label>Universal Account Number (UAN)</label>
+                    <input type="text" placeholder="10XXXXXXXXXX">
+                </div>
+                <div class="form-group">
+                    <label>Claim Type</label>
+                    <select>
+                        <option>Form 31 (Advance)</option>
+                        <option>Form 19 (Full Settlement)</option>
+                        <option>Form 10C (Pension)</option>
+                    </select>
+                </div>
+                <button class="btn-primary">Verify & Initiate Claim</button>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="main.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        function showSection(id) {
+            // Hide all sections
+            document.querySelectorAll('.content-section').forEach(s => s.classList.remove('active'));
+            // Remove active class from nav
+            document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+            
+            // Show target section
+            document.getElementById(id).classList.add('active');
+            // Add active to clicked link
+            event.currentTarget.classList.add('active');
+        }
+    </script>
+</body>
+</html>
